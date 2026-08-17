@@ -79,3 +79,12 @@ System Design
 ## Report
 
 Today I created the first design of my application. I planned the main screens and thought about how users will move between them. I also designed simple data models such as Student and Course. Finally, I prepared a development roadmap to follow during the next weeks. This planning will make the development process easier and more organized.
+
+# Day 15
+
+## Topic
+Greedy Algorithms
+
+## Report
+
+Today I learned about Greedy Algorithms. I studied how Greedy Algorithms make the best choice at each step. I learned that these algorithms try to find a good solution by choosing the best option at the current moment. I also looked at simple examples to understand the main idea. This helped me understand how Greedy Algorithms work.
