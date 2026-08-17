@@ -88,3 +88,155 @@ Greedy Algorithms
 ## Report
 
 Today I learned about Greedy Algorithms. I studied how Greedy Algorithms make the best choice at each step. I learned that these algorithms try to find a good solution by choosing the best option at the current moment. I also looked at simple examples to understand the main idea. This helped me understand how Greedy Algorithms work.
+
+
+# Day 16
+
+## Topic
+Greedy Algorithm Examples
+
+## Report
+
+Today I practiced Greedy Algorithms with simple examples in Java. I studied problems where choosing the best option at each step can give a good solution. I wrote small Java programs to understand the algorithm better. These examples helped me see how Greedy Algorithms can be used to solve different problems.
+
+
+
+# Day 17
+
+## Topic
+Backtracking
+
+## Report
+
+Today I learned about the Backtracking Algorithm. I studied how the algorithm tries a possible solution and goes back when the solution is not correct. I learned that Backtracking is useful for problems with many possible choices. I also looked at simple examples to understand the process. This helped me understand the basic idea of Backtracking.
+
+
+
+# Day 18
+
+## Topic
+Backtracking in Java
+
+## Report
+
+Today I practiced Backtracking with Java. I wrote simple programs that try different possible solutions. When a solution did not work, the program went back and tried another option. I learned how recursion is used with Backtracking. This practice helped me understand how Backtracking works in Java.
+
+
+
+# Day 19
+
+## Topic
+BFS
+
+## Report
+
+Today I learned about Breadth-First Search, also called BFS. I studied how BFS visits nodes level by level. I learned that BFS usually uses a Queue to store the nodes that need to be visited. I also wrote a simple Java example to practice BFS. This helped me understand how BFS searches a structure.
+
+# Day 20
+
+## Topic
+DFS
+
+## Report
+
+Today I learned about Depth-First Search, also called DFS. I studied how DFS goes deeper into a path before checking other paths. I learned that DFS can use a Stack or recursion. I wrote a simple Java example to practice DFS. This helped me understand the working logic of DFS.
+
+
+# Day 21
+
+## Topic
+BFS vs DFS
+
+## Report
+
+Today I compared BFS and DFS. I learned that BFS searches level by level, while DFS goes deeper into a path first. I also studied the difference between Queue and Stack in these algorithms. I practiced both algorithms with simple Java examples. This comparison helped me understand when BFS and DFS can be useful.
+
+
+# Day 22
+
+## Topic
+Maze Solving with BFS and DFS
+
+## Report
+
+Today I studied how BFS and DFS can be used to solve a maze. I represented the maze using a two-dimensional array in Java. I learned how BFS can find a short path by searching level by level. I also used DFS to explore different paths. This practice helped me understand search algorithms better.
+
+
+# Day 23
+
+## Topic
+Sudoku Problem and Algorithm Research
+
+## Report
+
+Today I started studying the Sudoku problem. I looked at the rules of Sudoku and thought about how an algorithm can solve it. I learned that Sudoku has many possible numbers and choices. I researched which algorithm can be useful for this problem. I decided to use Backtracking to create a Sudoku solver in Java.
+
+
+# Day 24
+
+## Topic
+Sudoku Board and Validation in Java
+
+## Report
+
+Today I created a Sudoku board using a two-dimensional array in Java. I worked on checking rows, columns, and boxes. I wrote methods to check if a number can be placed in a specific position. This helped me understand how Sudoku rules can be represented with code. I also tested the validation methods with different numbers.
+
+
+# Day 25
+
+## Topic
+Sudoku with Backtracking
+
+## Report
+
+Today I started solving Sudoku with the Backtracking Algorithm. I created a method that finds an empty cell and tries different numbers. If a number is not valid, the program tries another number. If a choice creates a problem, the algorithm goes back to the previous step. This helped me understand why Backtracking is useful for Sudoku.
+
+
+# Day 26
+
+## Topic
+Sudoku Solver Development
+
+## Report
+
+Today I continued developing my Sudoku solver in Java. I combined the board, validation methods, and Backtracking algorithm. The program can check possible numbers and continue until the Sudoku is solved. I tested the program with different Sudoku boards. This practice improved my Java and algorithm skills.
+
+
+# Day 27
+
+## Topic
+Testing the Sudoku Solver
+
+## Report
+
+Today I tested my Sudoku solver with different examples. I checked if the program could find the correct solution. I also tested empty cells, invalid numbers, and different Sudoku boards. When I found problems, I checked my code and fixed them. Testing helped me understand the importance of checking an algorithm carefully.
+
+
+# Day 28
+
+## Topic
+Improving the Sudoku Code
+
+## Report
+
+Today I improved my Sudoku Java code. I organized the methods and made the code easier to understand. I checked the validation and Backtracking methods again. I also removed some unnecessary code and tested the program after the changes. This helped me write cleaner and more organized Java code.
+
+
+# Day 29
+
+## Topic
+Algorithm Comparison
+
+## Report
+
+Today I reviewed the algorithms I studied during my internship. I compared Greedy, Backtracking, BFS, and DFS. I learned that each algorithm has a different way of solving problems. I also thought about which algorithm is better for different types of problems. This review helped me understand algorithms more clearly.
+
+
+# Day 30
+
+## Topic
+Final Review and Project Summary
+
+## Report
+
+Today I reviewed the topics I studied during my internship. I studied data structures such as Stack, Queue, Tree, and Heap. I also learned Greedy, Backtracking, BFS, and DFS algorithms. Finally, I completed my Sudoku solver in Java using the Backtracking Algorithm. This internship helped me improve my Java and algorithm skills.
