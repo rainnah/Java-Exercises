@@ -1,3 +1,13 @@
+# Day 5
+
+## Topic
+
+Introduction to Data Structures
+
+## Report
+
+Today I studied the basic concepts of Data Structures. I learned why data structures are important in programming and how they help organize data. I reviewed arrays and linked lists and compared their basic differences. I also studied simple examples in Java. This study helped me prepare for the next topics such as Stack, Queue, Tree, and Heap.
+
 
 # Day 6
 
